@@ -1,0 +1,444 @@
+/* ============================================================
+   HERO.CSS - Sección Principal Hero
+   ============================================================ */
+
+.hero-section {
+  position: relative;
+  padding: var(--spacing-20) 0;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F3F4F6 100%);
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(34, 197, 94, 0.05) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-12);
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-6);
+}
+
+/* ============================================================
+   HERO CONTENT (Izquierda)
+   ============================================================ */
+
+.hero-content {
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.hero-title {
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+  margin-bottom: var(--spacing-6);
+  color: var(--primary-dark);
+  letter-spacing: -0.02em;
+}
+
+.hero-title strong {
+  background: linear-gradient(135deg, var(--primary-electric), #1d4ed8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--gray-600);
+  margin-bottom: var(--spacing-8);
+  line-height: 1.8;
+}
+
+/* ============================================================
+   BADGES
+   ============================================================ */
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-8);
+}
+
+.badge-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-3) var(--spacing-4);
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--primary-electric);
+  animation: slideUp 0.6s ease-out 0.2s both;
+}
+
+.badge-item::before {
+  content: '✓';
+  display: block;
+  font-weight: bold;
+}
+
+/* ============================================================
+   HERO BUTTONS
+   ============================================================ */
+
+.hero-buttons {
+  display: flex;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-8);
+}
+
+.hero-buttons .btn {
+  animation: slideUp 0.6s ease-out both;
+}
+
+.hero-buttons .btn:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.hero-buttons .btn:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.hero-buttons .btn:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+/* ============================================================
+   HERO IMAGE (Derecha)
+   ============================================================ */
+
+.hero-image {
+  position: relative;
+  animation: slideInRight 0.8s ease-out;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-2xl);
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.hero-image:hover img {
+  transform: translateY(-10px);
+}
+
+.glow-effect {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(40px);
+  animation: pulse 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* ============================================================
+   STATS (Abajo del hero)
+   ============================================================ */
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-8);
+  margin-top: var(--spacing-16);
+  padding-top: var(--spacing-16);
+  border-top: 1px solid #E5E7EB;
+}
+
+.hero-stat {
+  text-align: center;
+  animation: scaleIn 0.6s ease-out;
+}
+
+.hero-stat-number {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-electric);
+  margin-bottom: var(--spacing-2);
+}
+
+.hero-stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ============================================================
+   ANIMACIONES
+   ============================================================ */
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - TABLET
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .hero-section {
+    padding: var(--spacing-16) 0;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-8);
+  }
+
+  .hero-title {
+    font-size: var(--font-size-4xl);
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - MOBILE
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: var(--spacing-12) 0;
+  }
+
+  .hero-section::before {
+    width: 400px;
+    height: 400px;
+    right: -30%;
+    top: -30%;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-3xl);
+    line-height: 1.3;
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-base);
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: var(--spacing-3);
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-badges {
+    flex-direction: column;
+  }
+
+  .badge-item {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+    margin-top: var(--spacing-8);
+    padding-top: var(--spacing-8);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding: var(--spacing-8) 0;
+  }
+
+  .hero-container {
+    padding: 0 var(--spacing-4);
+  }
+
+  .hero-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-6);
+  }
+
+  .badge-item {
+    font-size: var(--font-size-xs);
+  }
+
+  .hero-buttons .btn {
+    padding: var(--spacing-3) var(--spacing-4);
+  }
+
+  .hero-stat-number {
+    font-size: var(--font-size-3xl);
+  }
+}
+
+/* ============================================================
+   TEMA OSCURO
+   ============================================================ */
+
+@media (prefers-color-scheme: dark) {
+  .hero-section {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--gray-800) 100%);
+  }
+
+  .hero-title {
+    color: var(--primary-light);
+  }
+
+  .hero-subtitle {
+    color: var(--gray-400);
+  }
+
+  .badge-item {
+    background: rgba(37, 99, 235, 0.2);
+    border-color: rgba(37, 99, 235, 0.5);
+    color: var(--primary-electric);
+  }
+
+  .hero-stats {
+    border-top-color: var(--gray-700);
+  }
+
+  .hero-stat-label {
+    color: var(--gray-500);
+  }
+}
+
+/* ============================================================
+   ACCESIBILIDAD
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .hero-image,
+  .hero-badges,
+  .glow-effect,
+  .hero-stat {
+    animation: none;
+  }
+
+  .hero-image:hover img {
+    transform: none;
+  }
+}
+
+/* ============================================================
+   PARA ENLACES (FOCUS)
+   ============================================================ */
+
+.hero-section a:focus {
+  outline: 2px solid var(--primary-electric);
+  outline-offset: 4px;
+  border-radius: var(--radius-base);
+}
+
+/* ============================================================
+   PRINT
+   ============================================================ */
+
+@media print {
+  .hero-section::before,
+  .hero-section::after,
+  .glow-effect {
+    display: none;
+  }
+
+  .hero-image img {
+    box-shadow: none;
+  }
+}

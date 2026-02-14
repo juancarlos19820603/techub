@@ -1,0 +1,237 @@
+/* ============================================================
+   BENEFITS.CSS - Sección de Beneficios
+   ============================================================ */
+
+.benefits-section {
+  padding: var(--spacing-20) 0;
+  background: var(--white);
+}
+
+.benefits-section h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-16);
+  animation: fadeIn 0.6s ease-out;
+  color:#F9FAFB
+}
+
+/* ============================================================
+   GRID DE BENEFICIOS
+   ============================================================ */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-8);
+}
+
+/* ============================================================
+   TARJETA DE BENEFICIO
+   ============================================================ */
+
+.benefit-card {
+  padding: var(--spacing-8);
+  background: #F9FAFB;
+  border: 2px solid transparent;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: all var(--transition-base);
+  animation: slideUp 0.6s ease-out;
+}
+
+.benefit-card:nth-child(1) { animation-delay: 0.1s; }
+.benefit-card:nth-child(2) { animation-delay: 0.2s; }
+.benefit-card:nth-child(3) { animation-delay: 0.3s; }
+.benefit-card:nth-child(4) { animation-delay: 0.4s; }
+.benefit-card:nth-child(5) { animation-delay: 0.5s; }
+.benefit-card:nth-child(6) { animation-delay: 0.6s; }
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary-electric);
+  box-shadow: var(--shadow-lg);
+  background: var(--white);
+}
+
+.benefit-card:focus-within {
+  outline: 2px solid var(--primary-electric);
+  outline-offset: 4px;
+}
+
+/* ============================================================
+   ICONO DEL BENEFICIO
+   ============================================================ */
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-4);
+  display: inline-block;
+  transition: transform var(--transition-base);
+}
+
+.benefit-card:hover .benefit-icon {
+  transform: scale(1.2) rotate(5deg);
+}
+
+/* ============================================================
+   CONTENIDO DEL BENEFICIO
+   ============================================================ */
+
+.benefit-card h3 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-3);
+  color: var(--primary-dark);
+}
+
+.benefit-card p {
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   ANIMACIONES
+   ============================================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - TABLET
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-6);
+  }
+
+  .benefit-card {
+    padding: var(--spacing-6);
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - MOBILE
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .benefits-section {
+    padding: var(--spacing-12) 0;
+  }
+
+  .benefits-section h2 {
+    margin-bottom: var(--spacing-8);
+    font-size: var(--font-size-3xl);
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-4);
+  }
+
+  .benefit-card {
+    padding: var(--spacing-6);
+  }
+
+  .benefit-icon {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .benefit-card {
+    padding: var(--spacing-4);
+  }
+
+  .benefit-icon {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-3);
+  }
+
+  .benefit-card h3 {
+    font-size: var(--font-size-base);
+  }
+
+  .benefit-card p {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* ============================================================
+   TEMA OSCURO
+   ============================================================ */
+
+@media (prefers-color-scheme: dark) {
+  .benefits-section {
+    background: var(--primary-dark);
+  }
+
+  .benefit-card {
+    background: var(--gray-800);
+  }
+
+  .benefit-card:hover {
+    background: var(--gray-700);
+  }
+
+  .benefit-card h3 {
+    color: var(--primary-light);
+  }
+
+  .benefit-card p {
+    color: var(--gray-400);
+  }
+}
+
+/* ============================================================
+   ACCESIBILIDAD
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .benefit-card,
+  .benefit-icon {
+    animation: none;
+    transition: none;
+  }
+
+  .benefit-card:hover {
+    transform: none;
+  }
+
+  .benefit-card:hover .benefit-icon {
+    transform: none;
+  }
+}
+
+/* ============================================================
+   PRINT
+   ============================================================ */
+
+@media print {
+  .benefits-section {
+    background: var(--white);
+  }
+
+  .benefit-card {
+    page-break-inside: avoid;
+    border: 1px solid #000;
+  }
+}

@@ -1,0 +1,518 @@
+/* ============================================================
+   HEADER.CSS - Barra de Navegación
+   ============================================================ */
+
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--white);
+  border-bottom: 1px solid #E5E7EB;
+  z-index: var(--z-sticky);
+  transition: all var(--transition-base);
+  box-shadow: 0 0 0 transparent;
+}
+
+.header.scrolled {
+  box-shadow: var(--shadow-lg);
+  padding: var(--spacing-2) 0;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-4) var(--spacing-6);
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: var(--spacing-6);
+}
+
+/* ============================================================
+   LOGO
+   ============================================================ */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-dark);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--transition-base);
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo svg {
+  width: 32px;
+  height: 32px;
+  color: var(--primary-electric);
+}
+
+/* ============================================================
+   NAVEGACIÓN PRINCIPAL
+   ============================================================ */
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  flex: 1;
+  margin: 0 var(--spacing-8);
+}
+
+.nav-link {
+  font-size: var(--font-size-base);
+  color: var(--gray-600);
+  text-decoration: none;
+  font-weight: var(--font-weight-semibold);
+  transition: color var(--transition-base);
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-electric);
+  transition: width var(--transition-base);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: var(--primary-electric);
+}
+
+.nav-link:focus {
+  outline: 2px solid var(--primary-electric);
+  outline-offset: 4px;
+}
+
+/* ============================================================
+   SEARCH BAR
+   ============================================================ */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: var(--primary-light);
+  border: 2px solid transparent;
+  border-radius: var(--radius-full);
+  padding: 0 var(--spacing-4);
+  transition: all var(--transition-base);
+  width: 250px;
+}
+
+.search-bar:focus-within {
+  border-color: var(--primary-electric);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.search-bar input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: var(--spacing-3) 0;
+  font-size: var(--font-size-base);
+  color: var(--primary-dark);
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: var(--gray-500);
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  color: var(--gray-600);
+  cursor: pointer;
+  padding: 0 var(--spacing-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-base);
+}
+
+.search-bar button:hover {
+  color: var(--primary-electric);
+}
+
+.search-bar button svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ============================================================
+   HEADER ACTIONS
+   ============================================================ */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-6);
+}
+
+.cart-button {
+  background: none;
+  border: none;
+  color: var(--primary-dark);
+  font-size: 0;
+  cursor: pointer;
+  position: relative;
+  transition: color var(--transition-base);
+  padding: var(--spacing-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-button:hover {
+  color: var(--primary-electric);
+}
+
+.cart-button:focus {
+  outline: 2px solid var(--primary-electric);
+  outline-offset: 4px;
+  border-radius: var(--radius-base);
+}
+
+.cart-button svg {
+  width: 24px;
+  height: 24px;
+}
+
+.cart-button .badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 20px;
+  height: 20px;
+  font-size: var(--font-size-sm);
+  background: var(--error);
+  color: var(--white);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-bold);
+}
+
+/* ============================================================
+   MENU TOGGLE (Mobile)
+   ============================================================ */
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--spacing-2);
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--primary-dark);
+  border-radius: 2px;
+  transition: all var(--transition-base);
+}
+
+.menu-toggle:focus {
+  outline: 2px solid var(--primary-electric);
+  outline-offset: 4px;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ============================================================
+   RESPONSIVE - TABLET
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .header-container {
+    padding: var(--spacing-4) var(--spacing-6);
+    gap: var(--spacing-4);
+  }
+
+  .nav {
+    gap: var(--spacing-6);
+    margin: 0 var(--spacing-4);
+  }
+
+  .search-bar {
+    width: 200px;
+  }
+
+  .nav-link {
+    font-size: var(--font-size-sm);
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - MOBILE
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .header {
+    padding: var(--spacing-3) 0;
+  }
+
+  .header-container {
+    padding: var(--spacing-3) var(--spacing-4);
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: flex;
+    order: 3;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: var(--white);
+    border-bottom: 1px solid #E5E7EB;
+    padding: var(--spacing-4);
+    gap: var(--spacing-4);
+    margin: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height var(--transition-base);
+    order: 4;
+    flex-basis: 100%;
+    width: 100%;
+    z-index: var(--z-dropdown);
+  }
+
+  .nav.open {
+    max-height: 400px;
+  }
+
+  .search-bar {
+    width: 100%;
+    order: 2;
+  }
+
+  .nav-link {
+    padding: var(--spacing-3) 0;
+    border-bottom: 1px solid #E5E7EB;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .logo {
+    order: 1;
+  }
+
+  .header-actions {
+    order: 5;
+    width: 100%;
+    gap: var(--spacing-4);
+    margin-top: var(--spacing-2);
+  }
+
+  .cart-button {
+    flex: 1;
+    padding: var(--spacing-3) var(--spacing-4);
+    background: var(--primary-light);
+    border-radius: var(--radius-base);
+  }
+
+  .search-bar {
+    margin-top: var(--spacing-2);
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: var(--spacing-2) var(--spacing-3);
+  }
+
+  .logo {
+    gap: var(--spacing-2);
+    font-size: var(--font-size-base);
+  }
+
+  .logo svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .search-bar {
+    width: 100%;
+    padding: 0 var(--spacing-2);
+  }
+
+  .search-bar input {
+    font-size: var(--font-size-sm);
+  }
+
+  .header-actions {
+    gap: var(--spacing-2);
+  }
+
+  .cart-button svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .menu-toggle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .menu-toggle span {
+    width: 20px;
+  }
+}
+
+/* ============================================================
+   TEMA OSCURO
+   ============================================================ */
+
+@media (prefers-color-scheme: dark) {
+  .header {
+    background: var(--primary-dark);
+    border-bottom-color: var(--gray-700);
+  }
+
+  .logo {
+    color: var(--primary-light);
+  }
+
+  .nav-link {
+    color: var(--gray-400);
+  }
+
+  .nav-link:hover {
+    color: var(--primary-electric);
+  }
+
+  .search-bar {
+    background: var(--gray-800);
+    border-color: var(--gray-700);
+  }
+
+  .search-bar:focus-within {
+    border-color: var(--primary-electric);
+  }
+
+  .search-bar input {
+    color: var(--primary-light);
+  }
+
+  .search-bar input::placeholder {
+    color: var(--gray-500);
+  }
+
+  .search-bar button {
+    color: var(--gray-500);
+  }
+
+  .cart-button {
+    color: var(--primary-light);
+  }
+
+  .menu-toggle span {
+    background: var(--primary-light);
+  }
+
+  .nav {
+    background: var(--primary-dark);
+    border-bottom-color: var(--gray-700);
+  }
+
+  .nav-link {
+    border-bottom-color: var(--gray-700);
+  }
+
+  .cart-button {
+    background: var(--gray-800);
+  }
+
+  .search-bar {
+    background: var(--gray-800);
+  }
+}
+
+/* ============================================================
+   ESTADO ACTIVO
+   ============================================================ */
+
+.nav-link.active {
+  color: var(--primary-electric);
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* ============================================================
+   PARA ACCESIBILIDAD
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .header,
+  .nav-link,
+  .logo,
+  .cart-button,
+  .menu-toggle span,
+  .search-bar {
+    transition: none;
+  }
+}
+
+/* ============================================================
+   PRINT
+   ============================================================ */
+
+@media print {
+  .header {
+    border-bottom: 1px solid #000;
+    padding: var(--spacing-4) 0;
+  }
+
+  .search-bar,
+  .cart-button {
+    display: none;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+}

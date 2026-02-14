@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  <!-- Seguridad -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  
+  <!-- SEO -->
+  <title>TechHub - Tecnología Inteligente para tu Hogar | Smart Home 2K</title>
+  <meta name="description" content="Transforma tu hogar con tecnología inteligente 2K. Sistemas de seguridad, automatización y control por voz. Envío rápido, pago seguro, garantía 12 meses." />
+  <meta name="keywords" content="tecnología inteligente, hogar inteligente, smart home, seguridad, automatización, Alexa, Google Home" />
+  <meta name="author" content="TechHub" />
+  <meta name="theme-color" content="#0F172A" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="TechHub - Tecnología Inteligente 2K" />
+  <meta property="og:description" content="Protege lo que más amas con tecnología inteligente avanzada" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1558089120-d27e3187261c?w=1200&h=630&fit=crop" />
+  <meta property="og:url" content="https://example.com" />
+  <meta property="og:type" content="website" />
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TechHub - Tecnología Inteligente" />
+  <meta name="twitter:description" content="Transforma tu hogar con IA avanzada" />
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="src/css/global.css" />
+  <link rel="stylesheet" href="src/css/header.css" />
+  <link rel="stylesheet" href="src/css/hero.css" />
+  <link rel="stylesheet" href="src/css/benefits.css" />
+  <link rel="stylesheet" href="src/css/products.css" />
+  <link rel="stylesheet" href="src/css/footer.css" />
+  <link rel="stylesheet" href="src/css/modals.css" />
+  <link rel="stylesheet" href="src/css/trust.css" />
+  
+  
+</head>
+<body>
+
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect x="2" y="2" width="28" height="28" rx="4" stroke="currentColor" stroke-width="2"/>
+          <path d="M10 16h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="16" cy="10" r="2" fill="currentColor"/>
+        </svg>
+        <span>TechHub</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#productos" class="nav-link">Productos</a>
+        <a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <form class="search-bar">
+        <input type="text" placeholder="Buscar productos..." aria-label="Buscar productos">
+        <button type="submit" aria-label="Buscar">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="8.5" cy="8.5" r="6.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M14 14l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <button class="cart-button" aria-label="Carrito">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M9 2L7 6H2v14c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6h-5l-2-4H9z" 
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="badge">0</span>
+        </button>
+
+        <button class="menu-toggle" aria-label="Menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="inicio">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Protege lo que más amas con tecnología inteligente 2K</h1>
+        <p class="hero-subtitle">Sistemas de seguridad y automatización del hogar con IA avanzada</p>
+        
+        <div class="hero-badges">
+          <span class="badge-item">✓ Envíos rápidos</span>
+          <span class="badge-item">✓ Pago seguro</span>
+          <span class="badge-item">✓ Garantía 12 meses</span>
+        </div>
+
+        <div class="hero-buttons">
+          <button class="btn btn-primary">🛒 Comprar ahora</button>
+          <button class="btn btn-secondary">💬 WhatsApp</button>
+          <button class="btn btn-outline">📦 Ver más modelos</button>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img 
+          src="/images/240927_PF-observatorio-IA-web-1.jpg" 
+          alt="Producto principal"
+          loading="lazy"
+        />
+        <div class="glow-effect"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS SECTION -->
+  <section class="benefits-section">
+    <div class="container">
+      <h2>¿Por qué elegirnos?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">🔐</div>
+          <h3>Encriptación avanzada</h3>
+          <p>Protección de datos con estándar militar</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🎤</div>
+          <h3>Compatible con Alexa y Google</h3>
+          <p>Control por voz inteligente</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🏠</div>
+          <h3>Automatización inteligente</h3>
+          <p>Aprende tus hábitos y se adapta</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">⚡</div>
+          <h3>Eficiencia energética</h3>
+          <p>Ahorra hasta 40% en consumo</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">📱</div>
+          <h3>Controla desde cualquier lugar</h3>
+          <p>App iOS y Android</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🆘</div>
+          <h3>Soporte técnico 24/7</h3>
+          <p>Chat en vivo siempre disponible</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="products-section" id="productos">
+    <div class="container">
+      <h2>Catálogo de Productos Destacados</h2>
+      <div class="products-grid"></div>
+      <div class="products-footer">
+        <button class="btn btn-primary btn-large">Ver catálogo completo →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SECTION -->
+  <section class="trust-section">
+    <div class="container">
+      <h2>¿Por qué confiar en nosotros?</h2>
+      
+      <div class="trust-content">
+        <div class="trust-item">
+          <h3>🔒 Tus datos están protegidos</h3>
+          <ul>
+            <li>Encriptación de extremo a extremo</li>
+            <li>Servidores seguros con certificación ISO</li>
+            <li>Política de privacidad clara y transparente</li>
+          </ul>
+        </div>
+
+        <div class="trust-item">
+          <h3>💳 Métodos de pago seguros</h3>
+          <div class="payment-methods">
+            <span>Visa</span>
+            <span>Mastercard</span>
+            <span>PayPal</span>
+            <span>Mercado Pago</span>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <h3>⭐ Reseñas verificadas</h3>
+          <div class="testimonials">
+            <div class="testimonial">
+              <p>"Excelente servicio y producto de calidad"</p>
+              <span>- Juan Pérez</span>
+            </div>
+            <div class="testimonial">
+              <p>"Entrega rápida y atención al cliente inmejorable"</p>
+              <span>- María García</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-stats">
+        <div class="stat">
+          <strong>50K+</strong>
+          <span>Clientes satisfechos</span>
+        </div>
+        <div class="stat">
+          <strong>4.9★</strong>
+          <span>Calificación promedio</span>
+        </div>
+        <div class="stat">
+          <strong>24h</strong>
+          <span>Envío express</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-container">
+      <div class="cta-glow"></div>
+      <h2>Convierte tu hogar en un espacio inteligente hoy</h2>
+      <p>Aprovecha nuestra oferta especial con envío inmediato</p>
+      <button class="btn btn-primary btn-large">Comprar con envío inmediato →</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h4>Sobre nosotros</h4>
+          <ul>
+            <li><a href="#about">Acerca de TechHub</a></li>
+            <li><a href="#careers">Empleos</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#press">Prensa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Compra</h4>
+          <ul>
+            <li><a href="#products">Productos</a></li>
+            <li><a href="#deals">Ofertas</a></li>
+            <li><a href="#warranty">Garantía</a></li>
+            <li><a href="#shipping">Envíos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="#contact">Contacto</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#returns">Devoluciones</a></li>
+            <li><a href="#support">Soporte técnico</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#privacy">Privacidad</a></li>
+            <li><a href="#terms">Términos de servicio</a></li>
+            <li><a href="#cookies">Cookies</a></li>
+            <li><a href="#accessibility">Accesibilidad</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <h4>Síguenos</h4>
+        <div class="social-links">
+          <a href="#facebook" aria-label="Facebook">f</a>
+          <a href="#twitter" aria-label="Twitter">𝕏</a>
+          <a href="#instagram" aria-label="Instagram">📷</a>
+          <a href="#linkedin" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 TechHub. Todos los derechos reservados.</p>
+        <p>Diseñado con ❤️ para amantes de la tecnología</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="floating-buttons">
+    <button class="floating-main" aria-label="Menú flotante">
+      <span>+</span>
+    </button>
+
+    <div class="floating-menu" style="display: none;">
+      <button class="floating-button whatsapp" title="Contactar por WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a6.963 6.963 0 00-6.961 6.961 6.968 6.968 0 006.961 6.961h.004a6.968 6.968 0 006.961-6.96 6.964 6.964 0 00-6.961-6.962"/>
+        </svg>
+      </button>
+
+      <button class="floating-button chat" title="Iniciar chat">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+        </svg>
+      </button>
+
+      <button class="floating-button cart" title="Carrito">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+        </svg>
+        <span class="badge">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- CART MODAL -->
+  <div class="cart-modal-overlay" style="display: none;">
+    <div class="cart-modal">
+      <div class="cart-header">
+        <h2>Tu Carrito</h2>
+        <button class="close-btn">✕</button>
+      </div>
+
+      <div class="cart-content">
+        <div class="empty-cart">
+          <p>Tu carrito está vacío</p>
+          <button class="btn btn-primary">Continuar comprando</button>
+        </div>
+      </div>
+
+      <div class="cart-footer" style="display: none;">
+        <button class="btn btn-secondary">Seguir comprando</button>
+        <button class="btn btn-primary">Ir al pago</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="src/security.js"></script>
+  <script src="src/api.js"></script>
+  <script src="src/cart.js"></script>
+  <script src="src/products.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

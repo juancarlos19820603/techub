@@ -1,0 +1,433 @@
+/* ============================================================
+   TRUST.CSS - Sección ¿Por qué confiar en nosotros?
+   ============================================================ */
+
+.trust-section {
+  padding: var(--spacing-20) 0;
+  background: var(--white);
+}
+
+.trust-section h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-16);
+  animation: fadeIn 0.6s ease-out;
+  color:#F9FAFB
+}
+
+/* ============================================================
+   TABS/PESTAÑAS
+   ============================================================ */
+
+.trust-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: var(--spacing-12);
+  border-bottom: 2px solid #E5E7EB;
+  animation: slideUp 0.6s ease-out;
+}
+
+.trust-tab {
+  padding: var(--spacing-4) var(--spacing-6);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-600);
+  transition: all var(--transition-base);
+  position: relative;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.trust-tab:hover {
+  color: var(--primary-electric);
+}
+
+.trust-tab.active {
+  color: var(--primary-electric);
+  border-bottom-color: var(--primary-electric);
+}
+
+.trust-tab:focus {
+  outline: 2px solid var(--primary-electric);
+  outline-offset: 4px;
+}
+
+/* ============================================================
+   CONTENIDO DE TABS
+   ============================================================ */
+
+.trust-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-12);
+  margin-bottom: var(--spacing-16);
+  animation: slideUp 0.6s ease-out 0.2s both;
+}
+
+.trust-item {
+  padding: var(--spacing-8);
+  background: #F9FAFB;
+  border-radius: var(--radius-lg);
+  border: 1px solid #E5E7EB;
+}
+
+.trust-item h3 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-6);
+  color: var(--primary-dark);
+}
+
+.trust-item ul {
+  list-style: none;
+  margin-bottom: var(--spacing-4);
+}
+
+.trust-item li {
+  padding: var(--spacing-3) 0;
+  color: var(--gray-600);
+  font-size: var(--font-size-sm);
+}
+
+.trust-item li::before {
+  content: '✓ ';
+  color: var(--success);
+  font-weight: var(--font-weight-bold);
+  margin-right: var(--spacing-2);
+}
+
+/* ============================================================
+   MÉTODOS DE PAGO
+   ============================================================ */
+
+.payment-methods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-4);
+}
+
+.payment-methods span {
+  padding: var(--spacing-3) var(--spacing-6);
+  background: var(--white);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--primary-dark);
+  transition: all var(--transition-base);
+}
+
+.payment-methods span:hover {
+  border-color: var(--primary-electric);
+  color: var(--primary-electric);
+}
+
+/* ============================================================
+   TESTIMONIOS
+   ============================================================ */
+
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.testimonial {
+  padding: var(--spacing-4);
+  background: var(--white);
+  border-left: 4px solid var(--primary-electric);
+  border-radius: var(--radius-base);
+  transition: all var(--transition-base);
+}
+
+.testimonial:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+}
+
+.testimonial p {
+  margin-bottom: var(--spacing-2);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+  color: var(--gray-700);
+}
+
+.testimonial span {
+  display: block;
+  color: var(--gray-600);
+  font-size: var(--font-size-xs);
+  font-style: normal;
+}
+
+/* ============================================================
+   ESTADÍSTICAS
+   ============================================================ */
+
+.trust-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-8);
+  padding-top: var(--spacing-12);
+  border-top: 1px solid #E5E7EB;
+  animation: slideUp 0.6s ease-out 0.4s both;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: var(--font-size-4xl);
+  color: var(--primary-electric);
+  margin-bottom: var(--spacing-2);
+  font-weight: var(--font-weight-bold);
+}
+
+.stat span {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+}
+
+/* ============================================================
+   ANIMACIONES
+   ============================================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - TABLET
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .trust-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-8);
+  }
+
+  .trust-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - MOBILE
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .trust-section {
+    padding: var(--spacing-12) 0;
+  }
+
+  .trust-section h2 {
+    margin-bottom: var(--spacing-8);
+    font-size: var(--font-size-3xl);
+  }
+
+  .trust-tabs {
+    flex-wrap: wrap;
+    gap: var(--spacing-2);
+    margin-bottom: var(--spacing-8);
+    border-bottom: 1px solid #E5E7EB;
+  }
+
+  .trust-tab {
+    padding: var(--spacing-3) var(--spacing-4);
+    font-size: var(--font-size-sm);
+    border-bottom: none;
+  }
+
+  .trust-tab.active {
+    border-bottom-color: var(--primary-electric);
+  }
+
+  .trust-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+
+  .trust-stats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+}
+
+@media (max-width: 480px) {
+  .trust-section {
+    padding: var(--spacing-8) 0;
+  }
+
+  .trust-section h2 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .trust-tabs {
+    gap: 0;
+    margin-bottom: var(--spacing-6);
+  }
+
+  .trust-tab {
+    padding: var(--spacing-2) var(--spacing-3);
+    font-size: var(--font-size-xs);
+  }
+
+  .trust-item {
+    padding: var(--spacing-4);
+  }
+
+  .trust-item h3 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-4);
+  }
+
+  .payment-methods {
+    gap: var(--spacing-2);
+  }
+
+  .payment-methods span {
+    padding: var(--spacing-2) var(--spacing-3);
+    font-size: var(--font-size-xs);
+  }
+
+  .stat strong {
+    font-size: var(--font-size-3xl);
+  }
+
+  .stat span {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* ============================================================
+   TEMA OSCURO
+   ============================================================ */
+
+@media (prefers-color-scheme: dark) {
+  .trust-section {
+    background: var(--primary-dark);
+  }
+
+  .trust-tabs {
+    border-bottom-color: var(--gray-700);
+  }
+
+  .trust-tab {
+    color: var(--gray-400);
+  }
+
+  .trust-tab:hover {
+    color: var(--primary-electric);
+  }
+
+  .trust-tab.active {
+    color: var(--primary-electric);
+    border-bottom-color: var(--primary-electric);
+  }
+
+  .trust-item {
+    background: var(--gray-800);
+    border-color: var(--gray-700);
+  }
+
+  .trust-item h3 {
+    color: var(--primary-light);
+  }
+
+  .trust-item li {
+    color: var(--gray-400);
+  }
+
+  .payment-methods span {
+    background: var(--gray-700);
+    border-color: var(--gray-600);
+    color: var(--primary-light);
+  }
+
+  .payment-methods span:hover {
+    border-color: var(--primary-electric);
+  }
+
+  .testimonial {
+    background: var(--gray-700);
+  }
+
+  .testimonial p {
+    color: var(--gray-300);
+  }
+
+  .testimonial span {
+    color: var(--gray-500);
+  }
+
+  .trust-stats {
+    border-top-color: var(--gray-700);
+  }
+
+  .stat span {
+    color: var(--gray-400);
+  }
+}
+
+/* ============================================================
+   ACCESIBILIDAD
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .trust-section h2,
+  .trust-tabs,
+  .trust-content,
+  .trust-stats {
+    animation: none;
+  }
+
+  .testimonial:hover {
+    transform: none;
+  }
+
+  .payment-methods span:hover {
+    border-color: inherit;
+  }
+}
+
+/* ============================================================
+   PRINT
+   ============================================================ */
+
+@media print {
+  .trust-tabs {
+    display: none;
+  }
+
+  .trust-content {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-item {
+    page-break-inside: avoid;
+    border: 1px solid #000;
+  }
+
+  .trust-stats {
+    grid-template-columns: 1fr;
+  }
+}
